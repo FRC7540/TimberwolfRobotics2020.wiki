@@ -2,7 +2,7 @@ Photoelectric sensor: produces a beam of light that will be detected when reflec
 
 Issues: We don't have the IO-Link product needed to communicate with it
 
-Possible Uses: Sensing retro-reflective tape
+Possible Uses: Sensing retro-reflective tape, sensing when balls are in tube, automation on robot
 
 Will it be helpful?: probably not
 
