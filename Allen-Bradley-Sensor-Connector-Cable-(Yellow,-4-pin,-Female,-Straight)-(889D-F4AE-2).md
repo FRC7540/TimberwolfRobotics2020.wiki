@@ -1,4 +1,4 @@
-DC Micro (M12) cordset that provides "secure connections for proximity sensors, limit switches, photoelectric sensors and other field devices.  
+DC Micro (M12) cordset that provides "secure connections for proximity sensors, limit switches, photoelectric sensors and other field devices"  
 
 
 
