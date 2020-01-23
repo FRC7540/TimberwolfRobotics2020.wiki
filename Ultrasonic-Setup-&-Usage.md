@@ -21,16 +21,16 @@ Example of Ultrasonic Detection Code:
 
 `public void autonomousPeriodic() {`
 
-    `if(ultrasonic.GetRangeInches() > 12) {`
+    if(ultrasonic.GetRangeInches() > 12) {
 
-        `drive.tankDrive(.5, .5);`
+        drive.tankDrive(.5, .5);
 
-    `}`
+    }
 
-    `else {`
+    else {
 
-        `drive.tankDrive(0, 0);`
+        drive.tankDrive(0, 0);
 
-    `}`
+    }
 
 `}`
