@@ -16,5 +16,7 @@ _**Features**_
   Color data is best collected within 2cm of the target for
   the strongest color differentiation
 
+DOCS: http://www.revrobotics.com/content/sw/color-sensor-v3/sdk/docs/javadoc/index.html
+
 
 
