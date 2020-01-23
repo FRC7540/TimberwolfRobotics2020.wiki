@@ -1,6 +1,6 @@
 **Setting up the Ultrasonic Sensor:**
 
-* Bottom Most Small Pin Hole (sensor) to Bottom Most Analog In (roboRIO) 
+* Bottom Most Small Pin Hole [Furthest From Square Hole] (sensor) to Bottom Most Analog In (roboRIO) 
 * 2nd to Bottom Small Pin Hole (sensor) to Middle Analog In (roboRio)
 * 4th to Bottom Small Pin Hole (sensor) to DIO (roboRio)
 * 5th to Bottom Small Pin Hole (sensor) to Top Analog In (roboRio)
